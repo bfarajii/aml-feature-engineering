@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data folders
+data/
+
+
+# Output folders
+output/
+results/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Credentials and API keys
+.env
+
+# Mac system files
+.DS_Store
+
+# VS Code settings
+.vscode/
